@@ -8,7 +8,7 @@ $ yarn or $ npm install
 
 the packages used for testing are, jest, supertest, factory-girl, faker and the sqlite database
 ```
-$ yarn test or $ npm run test`
+$ yarn test or $ npm run test
 ```
 
 ## Database
