@@ -1,7 +1,3 @@
-Welcome to the chuva-tasks-project wiki!
-
-# TASKS PROJECT
-
 
 ## Installation
 to install all dependencies run the commands below
